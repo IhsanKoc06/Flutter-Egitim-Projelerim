@@ -1,4 +1,4 @@
-# 🚧 [Projenin Adı Buraya Gelecek]
+# 🚧 [Psiko AI]
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Eğitim](https://img.shields.io/badge/Eğitim-Tamamlandı-success) ![Durum](https://img.shields.io/badge/Proje_Durumu-Geliştiriliyor-orange)
 
